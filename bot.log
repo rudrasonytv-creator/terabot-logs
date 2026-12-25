@@ -878,3 +878,89 @@ x-turbo-charged-b
 00:36:17 INFO    Upload finished
 00:36:17 INFO    [job 1] Done.
 00:44:13 WARNING Server closed the connection: [Errno 57] Socket is not connected
+00:44:40 INFO    Bot is running. Keep this app open.
+00:44:40 INFO    Log upload enabled, repo rudrasonytv-creator/terabot-logs
+00:44:53 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig']
+00:44:53 INFO    [job 1] Processing https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig
+00:44:53 INFO    [job 1] Started
+00:44:53 INFO    [job 1] TeraVideo: getting the link...
+00:44:54 INFO    START resolve_teravideo
+00:44:54 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+00:44:56 INFO    HTTP 200 in 2.1s [application/json]
+00:44:56 INFO    teravideo response:
+{
+ "success": true,
+ "data": {
+  "title": "2026-04-13-18-34-22.mp4",
+  "extension": "mp4",
+  "category": "video",
+  "category_label": "Video (MP4)",
+  "is_video": true,
+  "size": 22272249,
+  "size_formatted": "21.2 MB",
+  "duration": 82,
+  "duration_formatted": "1m 22s",
+  "thumbnail": "https://teravideo.in/terabox-api/api.php?action=thumb&url=https%3A%2F%2Fdata.1024tera.com%2Fthumbnail%2Fc58e762b18d3a5e299fdd49f0ed69bbb%3Ffid%3D4399066089476-250528-96981815618288%26time%3D1798221600%26rt%3Dsh%26sign%3DFDTAER-DCb740ccc5511e5e8fedcff06b081203-neATeehooRRXBlS89EfqsA9Qchg%253D%26expires%3D8h%26chkv%3D0%26chkbd%3D0%26chkpc%3D%26dp-logid%3D258203425586204817%26dp-callid%3D0%26size%3Dc850_u580%26quality%3D100%26vuk%3D-%26ft%3Dvideo&share=https%3A%2F%2Fterasharefile.com%2Fs%2F1nBFeBMi8C5TsXUsTQLAYig&fid=96981815618288",
+  "fs_id": "96981815618288",
+  "download_url": "https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***",
+  "stream_url": "https://teravideo.in/terabox-player-online/?url=https%3A%2F%2Fterasharefile.com%2Fs%2F1nBFeBMi8C5TsXUsTQLAYig",
+  "share_url": "https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig",
+  "files": []
+ }
+}
+00:44:56 INFO    teravideo: 4 URL field(s) in the response
+00:44:56 INFO        thumbnail: https://teravideo.in/terabox-api/api.php?action=thumb&url=https%3A%2F%2Fdata.1024tera.com%2Fthumbnail%2Fc58e762b18d3a5e299fdd49f0ed69bbb%3Ffid%3D4399066089476-250528-96981815618288%26time%3D1798221600%26rt%3Dsh%26sign%3DFDTAER-DCb740ccc5511e5e8fedcff
+00:44:56 INFO        download_url: https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+00:44:56 INFO        stream_url: https://teravideo.in/terabox-player-online/?url=https%3A%2F%2Fterasharefile.com%2Fs%2F1nBFeBMi8C5TsXUsTQLAYig
+00:44:56 INFO        share_url: https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig
+00:44:56 INFO    teravideo: 1 'download_url' link(s) will be downloaded
+00:44:56 INFO    OK resolve_teravideo in 2.1s -> 1 file(s)
+00:44:56 INFO    TeraVideo: 1 direct link(s) received
+00:44:56 INFO        link 1: 2026-04-13-18-34-22.mp4 -> https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+00:44:56 INFO    TeraVideo: taking link 1/1: https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+00:44:56 INFO    [job 1] TeraVideo: downloading 1/1...
+00:44:56 INFO    START download
+00:44:56 INFO    Downloading '2026-04-13-18-34-22.mp4' with curl: https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+00:44:58 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 206 Partial Content
+Date: Fri, 25 Dec 2026 19:14:58 GMT
+Content-Type: video/mp4
+Content-Length: 1
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes 0-0/2859856
+content-disposition: attachment; filename="2026-04-13-18-34-22.mp4"; filename*=UTF-8''2026-04-13-18-34-22.mp4
+Accept-Ranges: bytes
+Cache-Control: private, no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: 0
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443
+00:44:58 INFO    Server supports ranges, 2.7 MB, 16 connections
+00:44:59 INFO    Downloading: 0.2 MB / 2.7 MB (9%)
+00:45:00 INFO    Downloading: 2.7 MB / 2.7 MB (100%)
+00:45:00 INFO    Parallel download finished in 3s (1.02 MB/s)
+00:45:00 INFO    OK download in 4.6s -> downloads/1/2026-04-13-18-34-22.mp4
+00:45:00 INFO    [job 1] Uploading 1/1...
+00:45:01 INFO    Remuxed with faststart
+00:45:01 INFO    Remux size: 2859856 -> 2399805 bytes
+00:45:01 INFO    File: 2026-04-13-18-34-22.mp4, 2.3 MB
+00:45:01 INFO    Video info: 480x854, 66s
+00:45:01 INFO    Upload started: 2026-04-13-18-34-22.mp4
+00:45:01 INFO    [job 1] Still working (8s)
+00:45:04 INFO    Uploading: 0.5 MB / 2.3 MB (21%)
+00:45:07 INFO    Uploading: 1.1 MB / 2.3 MB (49%)
+00:45:10 INFO    Uploading: 1.8 MB / 2.3 MB (76%)
+00:45:11 INFO    [job 1] Uploading: 1.8 MB / 2.3 MB (76%)
+00:45:13 INFO    Uploading: 2.3 MB / 2.3 MB (100%)
+00:45:14 INFO    Upload finished
+00:45:14 INFO    [job 1] Done.
