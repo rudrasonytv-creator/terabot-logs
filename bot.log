@@ -1,0 +1,879 @@
+23:22:14 INFO    Bot is running. Keep this app open.
+23:22:35 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1mikpMoF73l1fAX_xNJeYPQ']
+23:22:35 INFO    [job 1] Processing https://terasharefile.com/s/1mikpMoF73l1fAX_xNJeYPQ
+23:22:35 INFO    [job 1] Started
+23:22:35 INFO    [job 1] TeraVideo: getting the link...
+23:22:36 INFO    START resolve_teravideo
+23:22:36 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+23:22:43 INFO    [job 1] Still working (8s)
+23:22:44 INFO    HTTP 403 in 8.9s [application/json]
+23:22:44 ERROR   FAILED resolve_teravideo after 8.9s
+Traceback (most recent call last):
+  File "bot.py", line 697, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 116, in resolve_teravideo
+    raise RuntimeError(f"teravideo: HTTP {r.status_code}: {json.dumps(answer)[:200]}")
+RuntimeError: teravideo: HTTP 403: {"success": false, "error": "TeraBox security verification challenge (verify_v2/400210). Upstream security verification or CAPTCHA required.", "category": "verify_challenge", "upstream_code": 400141, 
+23:22:44 INFO    TeraVideo failed: RuntimeError('teravideo: HTTP 403: {"success": false, "error": "TeraBox security verification challenge (verify_v2/400210). Upstream security verification or CAPTCHA required.", "category": "verify_challenge", "upstream_code": 400141, ')
+23:22:44 INFO    [job 1] Failed.
+TeraVideo: teravideo: HTTP 403: {"success": false, "error": "TeraBox security verification challenge (verify_v2/400210). Upstream security verification or CAPTCHA required.", "category": "verify_challenge", "ups
+
+Do you want me to try other resolvers? Yes or no
+23:23:23 INFO    [job 1] Processing https://terasharefile.com/s/1mikpMoF73l1fAX_xNJeYPQ
+23:23:23 INFO    [job 1] Started
+23:23:24 INFO    [job 1] Queued for the other resolvers...
+23:23:24 INFO    [job 1] TeraWala: getting the link...
+23:23:24 INFO    START resolve_terawala
+23:23:24 INFO    HTTP POST https://terawala.in/api/resolve
+23:23:25 INFO    HTTP 403 in 1.0s [application/json]
+23:23:25 INFO    HTTP POST https://terawala.in/api/resolve
+23:23:26 INFO    HTTP 403 in 0.8s [application/json]
+23:23:26 ERROR   FAILED resolve_terawala after 1.7s
+Traceback (most recent call last):
+  File "bot.py", line 697, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 159, in resolve_terawala
+    raise RuntimeError(f"terawala: {error}")
+RuntimeError: terawala: HTTP 403: {"status": "error", "error": "Unsupported Domain", "details": "Only Diskwala, TeraBox, and Flezen links are supported."}
+23:23:26 INFO    TeraWala failed: RuntimeError('terawala: HTTP 403: {"status": "error", "error": "Unsupported Domain", "details": "Only Diskwala, TeraBox, and Flezen links are supported."}')
+23:23:26 INFO    [job 1] TeraBoxDownloaders: getting the link...
+23:23:26 INFO    START resolve_teraboxdownloaders
+23:23:26 INFO    HTTP GET https://teraboxdownloaders.com/
+23:23:27 INFO    HTTP 200 in 0.8s [text/html; charset=UTF-8]
+23:23:27 INFO    HTTP POST https://teraboxdownloaders.com/wp-admin/admin-ajax.php
+23:23:27 INFO    HTTP 200 in 0.5s [application/json; charset=UTF-8]
+23:23:27 INFO    HTTP POST https://labthrust.com/terabox/api/fetch
+23:23:30 INFO    HTTP 200 in 2.5s [application/json]
+23:23:30 INFO    OK resolve_teraboxdownloaders in 3.8s -> 1 file(s)
+23:23:30 INFO    [job 1] TeraBoxDownloaders: downloading 1/1...
+23:23:30 INFO    START download
+23:23:30 INFO    START download
+23:23:30 INFO    HTTP GET https://dl.iteraboxdownloader.com/playlist?surl=1mikpMoF73l1fAX_xNJeYPQ&fid=559812450414156&sig=aa367d75b8de413ea37b046a5c39212445bbdcfbe265
+23:23:32 INFO    [job 1] Still working (8s)
+23:23:33 INFO    HTTP 200 in 2.9s [application/vnd.apple.mpegurl]
+23:23:33 INFO    HTTP GET https://dl.iteraboxdownloader.com/segment?u=https%3A%2F%2Fv4.freeterabox.com%2Fvideo%2Fnetdisk-videotran-tky%2F598395514cc4d9ac2cba9b102b6b5
+23:23:36 INFO    HTTP 200 in 3.4s [application/octet-stream]
+23:23:36 INFO    segment 1/5: 0.4 MB in 3s
+23:23:36 INFO    HTTP GET https://dl.iteraboxdownloader.com/segment?u=https%3A%2F%2Fv4.freeterabox.com%2Fvideo%2Fnetdisk-videotran-tky%2F598395514cc4d9ac2cba9b102b6b5
+23:23:39 INFO    HTTP 200 in 2.3s [application/octet-stream]
+23:23:39 INFO    segment 2/5: 0.4 MB in 2s
+23:23:39 INFO    HTTP GET https://dl.iteraboxdownloader.com/segment?u=https%3A%2F%2Fv4.freeterabox.com%2Fvideo%2Fnetdisk-videotran-tky%2F598395514cc4d9ac2cba9b102b6b5
+23:23:40 INFO    [job 1] Still working (16s)
+23:23:44 INFO    HTTP 200 in 5.1s [application/octet-stream]
+23:23:44 INFO    segment 3/5: 1.3 MB in 5s
+23:23:44 INFO    HTTP GET https://dl.iteraboxdownloader.com/segment?u=https%3A%2F%2Fv4.freeterabox.com%2Fvideo%2Fnetdisk-videotran-tky%2F598395514cc4d9ac2cba9b102b6b5
+23:23:49 INFO    [job 1] Still working (25s)
+23:23:52 INFO    HTTP 200 in 8.8s [application/octet-stream]
+23:23:52 INFO    segment 4/5: 2.3 MB in 9s
+23:23:52 INFO    HTTP GET https://dl.iteraboxdownloader.com/segment?u=https%3A%2F%2Fv4.freeterabox.com%2Fvideo%2Fnetdisk-videotran-tky%2F598395514cc4d9ac2cba9b102b6b5
+23:23:57 INFO    [job 1] Still working (33s)
+23:24:00 INFO    HTTP 200 in 7.3s [application/octet-stream]
+23:24:00 INFO    segment 5/5: 1.5 MB in 7s
+23:24:00 INFO    OK download in 30.0s -> downloads/1/2026-04-13-21-27-25(1).mp4
+23:24:00 INFO    OK download in 30.0s -> downloads/1/2026-04-13-21-27-25(1).mp4
+23:24:00 INFO    [job 1] Uploading 1/1...
+23:24:00 INFO    Upload started: 2026-04-13-21-27-25(1).mp4
+23:24:00 INFO    TeraBoxDownloaders failed: ValueError('Cannot get entity by phone number as a bot (try using integer IDs, not strings)')
+23:24:00 INFO    [job 1] getindevicetera: getting the link...
+23:24:01 INFO    START resolve_getindevicetera
+23:24:01 INFO    HTTP GET https://getindevice.com/terabox-downloader/
+23:24:03 INFO    HTTP 200 in 2.1s [text/html; charset=utf-8]
+23:24:03 INFO    HTTP GET https://getindevice.com/api/token/?_t=1798221243189
+23:24:03 INFO    HTTP 200 in 0.3s [application/json]
+23:24:03 INFO    getindevicetera token: HTTP 200, fields ['token']
+23:24:03 INFO    HTTP POST https://getindevice.com/api/download/
+23:24:04 INFO    HTTP 401 in 1.1s [application/json]
+23:24:04 INFO    HTTP POST https://getindevice.com/api/download/
+23:24:04 INFO    HTTP 401 in 0.3s [application/json]
+23:24:04 INFO    HTTP POST https://getindevice.com/api/download/
+23:24:05 INFO    HTTP 401 in 0.3s [application/json]
+23:24:05 INFO    HTTP POST https://getindevice.com/api/download/
+23:24:05 INFO    HTTP 401 in 0.3s [application/json]
+23:24:05 INFO    HTTP POST https://getindevice.com/api/download/
+23:24:05 INFO    [job 1] Still working (41s)
+23:24:06 INFO    HTTP 401 in 1.4s [application/json]
+23:24:06 ERROR   FAILED resolve_getindevicetera after 5.9s
+Traceback (most recent call last):
+  File "bot.py", line 697, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 310, in resolve_getindevicetera
+    raise RuntimeError(f"getindevicetera: {error}")
+RuntimeError: getindevicetera: HTTP 401: {"error":"Missing request token"}
+23:24:06 INFO    getindevicetera failed: RuntimeError('getindevicetera: HTTP 401: {"error":"Missing request token"}')
+23:24:06 INFO    [job 1] Failed.
+TeraWala: terawala: HTTP 403: {"status": "error", "error": "Unsupported Domain", "details": "Only Diskwala, TeraBox, and Flezen links are supported."}
+TeraBoxDownloaders: Cannot get entity by phone number as a bot (try using integer IDs, not strings)
+getindevicetera: getindevicetera: HTTP 401: {"error":"Missing request token"}
+23:29:29 INFO    Bot is running. Keep this app open.
+23:29:45 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1mikpMoF73l1fAX_xNJeYPQ']
+23:29:45 INFO    [job 1] Processing https://terasharefile.com/s/1mikpMoF73l1fAX_xNJeYPQ
+23:29:45 INFO    [job 1] Started
+23:29:46 INFO    [job 1] TeraVideo: getting the link...
+23:29:46 INFO    START resolve_teravideo
+23:29:46 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+23:29:54 INFO    [job 1] Still working (8s)
+23:29:56 INFO    HTTP 200 in 10.6s [application/json]
+23:29:56 INFO    OK resolve_teravideo in 10.6s -> 1 file(s)
+23:29:56 INFO    [job 1] TeraVideo: downloading 1/1...
+23:29:57 INFO    START download
+23:30:02 INFO    [job 1] Still working (16s)
+23:30:10 INFO    [job 1] Still working (24s)
+23:30:13 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 18:00:13 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */6242540
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 18:00:12 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {"
+23:30:13 INFO    Range probe: server did not answer 206 Partial Content
+23:30:13 INFO    Range requests not supported, using single-connection curl
+23:30:18 INFO    [job 1] Still working (33s)
+23:30:27 INFO    [job 1] Still working (41s)
+23:30:35 INFO    [job 1] Still working (49s)
+23:30:38 INFO    curl finished: 6.0 MB
+23:30:38 INFO    OK download in 41.4s -> downloads/1/2026-04-13-21-27-25(1).mp4
+23:30:38 INFO    [job 1] Uploading 1/1...
+23:30:38 INFO    Upload started: 2026-04-13-21-27-25(1).mp4
+23:30:39 INFO    Uploading: 0.1 MB / 6.0 MB (2%)
+23:30:43 INFO    Uploading: 0.9 MB / 6.0 MB (14%)
+23:30:43 INFO    [job 1] Uploading: 0.9 MB / 6.0 MB (14%)
+23:30:46 INFO    Uploading: 1.6 MB / 6.0 MB (27%)
+23:30:49 INFO    Uploading: 2.4 MB / 6.0 MB (39%)
+23:30:52 INFO    [job 1] Uploading: 2.8 MB / 6.0 MB (46%)
+23:30:53 INFO    Uploading: 3.1 MB / 6.0 MB (52%)
+23:30:56 INFO    Uploading: 3.9 MB / 6.0 MB (65%)
+23:30:59 INFO    Uploading: 4.6 MB / 6.0 MB (77%)
+23:31:00 INFO    [job 1] Uploading: 4.8 MB / 6.0 MB (79%)
+23:31:03 INFO    Uploading: 5.4 MB / 6.0 MB (90%)
+23:31:05 INFO    Uploading: 6.0 MB / 6.0 MB (100%)
+23:31:06 INFO    Upload finished
+23:31:06 INFO    [job 1] Done.
+23:32:43 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw']
+23:32:43 INFO    [job 2] Processing https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw
+23:32:43 INFO    [job 2] Started
+23:32:43 INFO    [job 2] TeraVideo: getting the link...
+23:32:43 INFO    START resolve_teravideo
+23:32:43 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+23:32:45 INFO    HTTP 200 in 2.1s [application/json]
+23:32:45 INFO    OK resolve_teravideo in 2.1s -> 1 file(s)
+23:32:45 INFO    [job 2] TeraVideo: downloading 1/1...
+23:32:45 INFO    START download
+23:32:48 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 18:02:48 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */906724
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 18:02:48 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":6048
+23:32:48 INFO    Range probe: server did not answer 206 Partial Content
+23:32:48 INFO    Range requests not supported, using single-connection curl
+23:33:51 INFO    [job 2] Still working (68s)
+23:33:51 ERROR   FAILED download after 65.3s
+Traceback (most recent call last):
+  File "bot.py", line 697, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 903, in download
+    raise RuntimeError(f"curl failed with exit code {done.returncode}")
+RuntimeError: curl failed with exit code 52
+23:33:51 INFO    TeraVideo failed: RuntimeError('curl failed with exit code 52')
+23:33:51 INFO    [job 2] Failed.
+TeraVideo: curl failed with exit code 52
+
+Do you want me to try other resolvers? Yes or no
+23:34:49 INFO    Bot is running. Keep this app open.
+23:34:56 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw']
+23:34:56 INFO    [job 1] Processing https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw
+23:34:56 INFO    [job 1] Started
+23:34:56 INFO    [job 1] TeraVideo: getting the link...
+23:34:56 INFO    START resolve_teravideo
+23:34:56 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+23:34:57 INFO    HTTP 200 in 1.1s [application/json]
+23:34:57 INFO    OK resolve_teravideo in 1.1s -> 1 file(s)
+23:34:57 INFO    [job 1] TeraVideo: downloading 1/1...
+23:34:57 INFO    START download
+23:35:02 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 18:05:02 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */906724
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 18:05:01 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":6048
+23:35:02 INFO    Range probe: server did not answer 206 Partial Content
+23:35:02 INFO    Range requests not supported, using single-connection curl
+23:35:04 INFO    [job 1] Still working (8s)
+23:35:11 INFO    curl finished: 0.9 MB
+23:35:11 INFO    OK download in 13.4s -> downloads/1/2026-04-13-21-26-58.mp4
+23:35:11 INFO    [job 1] Uploading 1/1...
+23:35:11 INFO    Upload started: 2026-04-13-21-26-58.mp4
+23:35:12 INFO    Uploading: 0.1 MB / 0.9 MB (14%)
+23:35:12 INFO    [job 1] Uploading: 0.1 MB / 0.9 MB (14%)
+23:35:16 INFO    Uploading: 0.8 MB / 0.9 MB (86%)
+23:35:16 INFO    Uploading: 0.9 MB / 0.9 MB (100%)
+23:35:17 INFO    Upload finished
+23:35:17 INFO    [job 1] Done.
+23:36:10 WARNING Server closed the connection: [Errno 57] Socket is not connected
+23:43:11 INFO    Bot is running. Keep this app open.
+23:43:29 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw']
+23:43:29 INFO    [job 1] Processing https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw
+23:43:29 INFO    [job 1] Started
+23:43:29 INFO    [job 1] TeraVideo: getting the link...
+23:43:30 INFO    START resolve_teravideo
+23:43:30 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+23:43:31 INFO    HTTP 200 in 1.0s [application/json]
+23:43:31 INFO    OK resolve_teravideo in 1.0s -> 1 file(s)
+23:43:31 INFO    [job 1] TeraVideo: downloading 1/1...
+23:43:31 INFO    START download
+23:43:37 INFO    [job 1] Still working (8s)
+23:43:38 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 18:13:38 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */906724
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 18:13:38 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {"g
+23:43:38 INFO    Range probe: server did not answer 206 Partial Content
+23:43:38 INFO    Range requests not supported, using single-connection curl
+23:43:44 INFO    curl finished: 0.9 MB
+23:43:44 INFO    OK download in 13.0s -> downloads/1/2026-04-13-21-26-58.mp4
+23:43:44 INFO    [job 1] Uploading 1/1...
+23:43:44 INFO    Upload started: 2026-04-13-21-26-58.mp4
+23:43:45 INFO    Uploading: 0.1 MB / 0.9 MB (14%)
+23:43:46 INFO    [job 1] Uploading: 0.1 MB / 0.9 MB (14%)
+23:43:48 INFO    Uploading: 0.8 MB / 0.9 MB (86%)
+23:43:49 INFO    Uploading: 0.9 MB / 0.9 MB (100%)
+23:43:50 INFO    Upload finished
+23:43:50 INFO    [job 1] Done.
+23:48:34 WARNING Server closed the connection: [Errno 57] Socket is not connected
+23:48:46 INFO    Bot is running. Keep this app open.
+23:49:15 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw']
+23:49:15 INFO    [job 1] Processing https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw
+23:49:15 INFO    [job 1] Started
+23:49:15 INFO    [job 1] TeraVideo: getting the link...
+23:49:15 INFO    START resolve_teravideo
+23:49:15 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+23:49:16 INFO    HTTP 200 in 1.2s [application/json]
+23:49:16 INFO    OK resolve_teravideo in 1.2s -> 1 file(s)
+23:49:16 INFO    [job 1] TeraVideo: downloading 1/1...
+23:49:16 INFO    START download
+23:49:21 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 18:19:21 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */906724
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 18:19:21 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {"g
+23:49:21 INFO    Range probe: server did not answer 206 Partial Content
+23:49:21 INFO    Range requests not supported, using single-connection curl
+23:49:23 INFO    [job 1] Still working (8s)
+23:49:27 INFO    curl finished: 0.9 MB
+23:49:27 INFO    OK download in 10.1s -> downloads/1/2026-04-13-21-26-58.mp4
+23:49:27 INFO    [job 1] Uploading 1/1...
+23:49:40 INFO    [job 1] Still working (26s)
+23:49:40 INFO    No video info found for downloads/1/2026-04-13-21-26-58.mp4
+23:49:40 INFO    Upload started: 2026-04-13-21-26-58.mp4
+23:49:41 INFO    Uploading: 0.1 MB / 0.9 MB (14%)
+23:49:44 INFO    Uploading: 0.8 MB / 0.9 MB (86%)
+23:49:45 INFO    Uploading: 0.9 MB / 0.9 MB (100%)
+23:49:46 INFO    Upload finished
+23:49:46 INFO    [job 1] Done.
+23:51:06 WARNING Server closed the connection: [Errno 57] Socket is not connected
+23:56:51 INFO    Bot is running. Keep this app open.
+23:57:46 INFO    Bot is running. Keep this app open.
+23:58:14 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw']
+23:58:14 INFO    [job 1] Processing https://terasharefile.com/s/1LsErwjBm0yRIZUuWRZ9Jgw
+23:58:14 INFO    [job 1] Started
+23:58:14 INFO    [job 1] TeraVideo: getting the link...
+23:58:14 INFO    START resolve_teravideo
+23:58:14 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+23:58:16 INFO    HTTP 200 in 1.9s [application/json]
+23:58:16 INFO    OK resolve_teravideo in 1.9s -> 1 file(s)
+23:58:16 INFO    [job 1] TeraVideo: downloading 1/1...
+23:58:16 INFO    START download
+23:58:20 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 18:28:19 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */906724
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 18:28:19 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {"g
+23:58:20 INFO    Range probe: server did not answer 206 Partial Content
+23:58:20 INFO    Range requests not supported, using single-connection curl
+23:58:22 INFO    [job 1] Still working (8s)
+23:58:26 INFO    curl finished: 0.9 MB
+23:58:26 INFO    OK download in 10.2s -> downloads/1/2026-04-13-21-26-58.mp4
+23:58:26 INFO    [job 1] Uploading 1/1...
+23:58:27 INFO    Remuxed with faststart
+23:58:27 INFO    Could not inspect file: NameError("name 'mp4_layout' is not defined")
+23:58:27 INFO    Video info: 452x848, 9s
+23:58:27 INFO    Upload started: 2026-04-13-21-26-58.mp4
+23:58:28 INFO    Uploading: 0.1 MB / 0.8 MB (16%)
+23:58:31 INFO    [job 1] Uploading: 0.6 MB / 0.8 MB (80%)
+23:58:31 INFO    Uploading: 0.8 MB / 0.8 MB (96%)
+23:58:31 INFO    Uploading: 0.8 MB / 0.8 MB (100%)
+23:58:32 INFO    Upload finished
+23:58:32 INFO    [job 1] Done.
+23:59:47 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1qI7Fg3R1MSCJmG7n4BtlKw']
+23:59:47 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1ioeLvDqOkUwC9G2abEx96Q']
+23:59:47 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig']
+23:59:47 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1LK--wP9GB01GO0eUbiFHYQ']
+23:59:47 INFO    [job 2] Processing https://terasharefile.com/s/1qI7Fg3R1MSCJmG7n4BtlKw
+23:59:47 INFO    [job 2] Started
+23:59:47 INFO    [job 2] TeraVideo: getting the link...
+23:59:47 INFO    START resolve_teravideo
+23:59:47 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+23:59:55 INFO    [job 2] Still working (8s)
+23:59:55 INFO    HTTP 200 in 8.3s [application/json]
+23:59:55 INFO    OK resolve_teravideo in 8.3s -> 1 file(s)
+23:59:55 INFO    [job 2] TeraVideo: downloading 1/1...
+23:59:55 INFO    START download
+00:00:00 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 18:29:59 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */4313284
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 18:29:59 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {"
+00:00:00 INFO    Range probe: server did not answer 206 Partial Content
+00:00:00 INFO    Range requests not supported, using single-connection curl
+00:00:03 INFO    [job 2] Still working (16s)
+00:00:11 INFO    curl finished: 4.1 MB
+00:00:11 INFO    OK download in 15.4s -> downloads/2/2026-04-13-21-26-58.mp4
+00:00:11 INFO    [job 2] Uploading 1/1...
+00:00:11 INFO    Remuxed with faststart
+00:00:11 INFO    Could not inspect file: NameError("name 'mp4_layout' is not defined")
+00:00:11 INFO    Video info: 352x640, 170s
+00:00:11 INFO    Upload started: 2026-04-13-21-26-58.mp4
+00:00:11 INFO    [job 2] Still working (24s)
+00:00:12 INFO    Uploading: 0.1 MB / 3.1 MB (4%)
+00:00:15 INFO    Uploading: 0.6 MB / 3.1 MB (20%)
+00:00:18 INFO    Uploading: 1.1 MB / 3.1 MB (36%)
+00:00:20 INFO    [job 2] Uploading: 1.4 MB / 3.1 MB (44%)
+00:00:21 INFO    Uploading: 1.6 MB / 3.1 MB (52%)
+00:00:25 INFO    Uploading: 2.0 MB / 3.1 MB (64%)
+00:00:29 INFO    Uploading: 2.5 MB / 3.1 MB (80%)
+00:00:29 INFO    [job 2] Uploading: 2.5 MB / 3.1 MB (80%)
+00:00:32 INFO    Uploading: 3.0 MB / 3.1 MB (96%)
+00:00:33 INFO    Uploading: 3.1 MB / 3.1 MB (100%)
+00:00:34 INFO    Upload finished
+00:00:34 INFO    [job 2] Done.
+00:00:34 INFO    [job 3] Processing https://terasharefile.com/s/1ioeLvDqOkUwC9G2abEx96Q
+00:00:34 INFO    [job 3] Started
+00:00:34 INFO    [job 3] TeraVideo: getting the link...
+00:00:34 INFO    START resolve_teravideo
+00:00:34 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+00:00:36 INFO    HTTP 200 in 1.1s [application/json]
+00:00:36 INFO    OK resolve_teravideo in 1.1s -> 1 file(s)
+00:00:36 INFO    [job 3] TeraVideo: downloading 1/1...
+00:00:36 INFO    START download
+00:00:38 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 18:30:38 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */1601196
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 18:30:38 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {"
+00:00:38 INFO    Range probe: server did not answer 206 Partial Content
+00:00:38 INFO    Range requests not supported, using single-connection curl
+00:00:42 INFO    [job 3] Still working (8s)
+00:00:43 INFO    curl finished: 1.5 MB
+00:00:43 INFO    OK download in 7.3s -> downloads/3/2026-04-13-21-26-58(2).mp4
+00:00:43 INFO    [job 3] Uploading 1/1...
+00:00:43 INFO    Remuxed with faststart
+00:00:43 INFO    Could not inspect file: NameError("name 'mp4_layout' is not defined")
+00:00:43 INFO    Video info: 380x720, 64s
+00:00:43 INFO    Upload started: 2026-04-13-21-26-58(2).mp4
+00:00:44 INFO    Uploading: 0.1 MB / 1.2 MB (10%)
+00:00:47 INFO    Uploading: 0.6 MB / 1.2 MB (54%)
+00:00:50 INFO    [job 3] Uploading: 1.0 MB / 1.2 MB (86%)
+00:00:51 INFO    Uploading: 1.1 MB / 1.2 MB (97%)
+00:00:51 INFO    Uploading: 1.2 MB / 1.2 MB (100%)
+00:00:52 INFO    Upload finished
+00:00:52 INFO    [job 3] Done.
+00:00:52 INFO    [job 4] Processing https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig
+00:00:52 INFO    [job 4] Started
+00:00:53 INFO    [job 4] TeraVideo: getting the link...
+00:00:53 INFO    START resolve_teravideo
+00:00:53 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+00:00:54 INFO    HTTP 200 in 1.1s [application/json]
+00:00:54 INFO    OK resolve_teravideo in 1.1s -> 1 file(s)
+00:00:54 INFO    [job 4] TeraVideo: downloading 1/1...
+00:00:54 INFO    START download
+00:00:57 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 18:30:56 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */2859856
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 18:30:56 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604
+00:00:57 INFO    Range probe: server did not answer 206 Partial Content
+00:00:57 INFO    Range requests not supported, using single-connection curl
+00:01:01 INFO    [job 4] Still working (8s)
+00:01:05 INFO    curl finished: 2.7 MB
+00:01:05 INFO    OK download in 11.4s -> downloads/4/2026-04-13-18-34-22.mp4
+00:01:05 INFO    [job 4] Uploading 1/1...
+00:01:06 INFO    Remuxed with faststart
+00:01:06 INFO    Could not inspect file: NameError("name 'mp4_layout' is not defined")
+00:01:06 INFO    Video info: 480x854, 66s
+00:01:06 INFO    Upload started: 2026-04-13-18-34-22.mp4
+00:01:07 INFO    Uploading: 0.1 MB / 2.3 MB (5%)
+00:01:09 INFO    [job 4] Uploading: 0.4 MB / 2.3 MB (16%)
+00:01:10 INFO    Uploading: 0.5 MB / 2.3 MB (21%)
+00:01:14 INFO    Uploading: 1.0 MB / 2.3 MB (43%)
+00:01:17 INFO    Uploading: 1.5 MB / 2.3 MB (65%)
+00:01:18 INFO    [job 4] Uploading: 1.5 MB / 2.3 MB (65%)
+00:01:21 INFO    Uploading: 2.0 MB / 2.3 MB (87%)
+00:01:24 INFO    Uploading: 2.3 MB / 2.3 MB (100%)
+00:01:25 INFO    Upload finished
+00:01:25 INFO    [job 4] Done.
+00:01:25 INFO    [job 5] Processing https://terasharefile.com/s/1LK--wP9GB01GO0eUbiFHYQ
+00:01:25 INFO    [job 5] Started
+00:01:25 INFO    [job 5] TeraVideo: getting the link...
+00:01:25 INFO    START resolve_teravideo
+00:01:25 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+00:01:33 INFO    HTTP 403 in 7.8s [application/json]
+00:01:33 ERROR   FAILED resolve_teravideo after 7.8s
+Traceback (most recent call last):
+  File "bot.py", line 697, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 116, in resolve_teravideo
+    raise RuntimeError(f"teravideo: HTTP {r.status_code}: {json.dumps(answer)[:200]}")
+RuntimeError: teravideo: HTTP 403: {"success": false, "error": "TeraBox security verification challenge (verify_v2/400210). Upstream security verification or CAPTCHA required.", "category": "verify_challenge", "upstream_code": 400141, 
+00:01:33 INFO    TeraVideo failed: RuntimeError('teravideo: HTTP 403: {"success": false, "error": "TeraBox security verification challenge (verify_v2/400210). Upstream security verification or CAPTCHA required.", "category": "verify_challenge", "upstream_code": 400141, ')
+00:01:33 INFO    [job 5] Failed.
+TeraVideo: teravideo: HTTP 403: {"success": false, "error": "TeraBox security verification challenge (verify_v2/400210). Upstream security verification or CAPTCHA required.", "category": "verify_challenge", "ups
+
+Do you want me to try other resolvers? Yes or no
+00:02:01 INFO    [job 5] Processing https://terasharefile.com/s/1LK--wP9GB01GO0eUbiFHYQ
+00:02:01 INFO    [job 5] Started
+00:02:01 INFO    [job 5] Queued for the other resolvers...
+00:02:01 INFO    [job 5] TeraWala: getting the link...
+00:02:01 INFO    START resolve_terawala
+00:02:01 INFO    HTTP POST https://terawala.in/api/resolve
+00:02:02 INFO    HTTP 403 in 0.6s [application/json]
+00:02:02 INFO    HTTP POST https://terawala.in/api/resolve
+00:02:04 INFO    HTTP 403 in 2.0s [application/json]
+00:02:04 ERROR   FAILED resolve_terawala after 2.6s
+Traceback (most recent call last):
+  File "bot.py", line 697, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 159, in resolve_terawala
+    raise RuntimeError(f"terawala: {error}")
+RuntimeError: terawala: HTTP 403: {"status": "error", "error": "Unsupported Domain", "details": "Only Diskwala, TeraBox, and Flezen links are supported."}
+00:02:04 INFO    TeraWala failed: RuntimeError('terawala: HTTP 403: {"status": "error", "error": "Unsupported Domain", "details": "Only Diskwala, TeraBox, and Flezen links are supported."}')
+00:02:04 INFO    [job 5] TeraBoxDownloaders: getting the link...
+00:02:04 INFO    START resolve_teraboxdownloaders
+00:02:04 INFO    HTTP GET https://teraboxdownloaders.com/
+00:02:06 INFO    HTTP 200 in 2.1s [text/html; charset=UTF-8]
+00:02:06 INFO    HTTP POST https://teraboxdownloaders.com/wp-admin/admin-ajax.php
+00:02:07 INFO    HTTP 200 in 0.7s [application/json; charset=UTF-8]
+00:02:07 INFO    HTTP POST https://labthrust.com/terabox/api/fetch
+00:02:09 INFO    [job 5] Still working (8s)
+00:02:11 INFO    HTTP 200 in 4.3s [application/json]
+00:02:11 INFO    OK resolve_teraboxdownloaders in 7.2s -> 1 file(s)
+00:02:11 INFO    [job 5] TeraBoxDownloaders: downloading 1/1...
+00:02:11 INFO    START download
+00:02:11 INFO    START download
+00:02:11 INFO    HTTP GET https://dl.iteraboxdownloader.com/playlist?surl=1LK--wP9GB01GO0eUbiFHYQ&fid=385445441083903&sig=172586620624674f2b201b7af3874da8c0ef40372b08
+00:02:12 INFO    HTTP 200 in 1.0s [application/vnd.apple.mpegurl]
+00:02:12 INFO    HTTP GET https://dl.iteraboxdownloader.com/segment?u=https%3A%2F%2Fv4.freeterabox.com%2Fvideo%2Fnetdisk-videotran-tky%2F8d628056a802d0525b0ba5e519e80
+00:02:17 INFO    [job 5] Still working (16s)
+00:02:18 INFO    HTTP 200 in 6.2s [application/octet-stream]
+00:02:18 INFO    segment 1/3: 0.4 MB in 6s
+00:02:18 INFO    HTTP GET https://dl.iteraboxdownloader.com/segment?u=https%3A%2F%2Fv4.freeterabox.com%2Fvideo%2Fnetdisk-videotran-tky%2F8d628056a802d0525b0ba5e519e80
+00:02:21 INFO    HTTP 200 in 2.9s [application/octet-stream]
+00:02:21 INFO    segment 2/3: 0.4 MB in 3s
+00:02:21 INFO    HTTP GET https://dl.iteraboxdownloader.com/segment?u=https%3A%2F%2Fv4.freeterabox.com%2Fvideo%2Fnetdisk-videotran-tky%2F8d628056a802d0525b0ba5e519e80
+00:02:25 INFO    [job 5] Still working (24s)
+00:02:27 INFO    HTTP 200 in 5.4s [application/octet-stream]
+00:02:27 INFO    segment 3/3: 0.7 MB in 5s
+00:02:27 INFO    OK download in 15.7s -> downloads/5/2026-04-13-21-26-40(2).mp4
+00:02:27 INFO    OK download in 15.7s -> downloads/5/2026-04-13-21-26-40(2).mp4
+00:02:27 INFO    [job 5] Uploading 1/1...
+00:02:27 INFO    Remuxed with faststart
+00:02:27 INFO    Could not inspect file: NameError("name 'mp4_layout' is not defined")
+00:02:27 INFO    Video info: 480x714, 42s
+00:02:27 INFO    Upload started: 2026-04-13-21-26-40(2).mp4
+00:02:28 INFO    Uploading: 0.1 MB / 1.2 MB (10%)
+00:02:31 INFO    Uploading: 0.8 MB / 1.2 MB (60%)
+00:02:33 INFO    Uploading: 1.2 MB / 1.2 MB (100%)
+00:02:33 INFO    [job 5] Uploading: 1.2 MB / 1.2 MB (100%)
+00:02:34 INFO    Upload finished
+00:02:34 INFO    [job 5] Done.
+00:04:03 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig']
+00:04:03 INFO    [job 6] Processing https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig
+00:04:03 INFO    [job 6] Started
+00:04:03 INFO    [job 6] TeraVideo: getting the link...
+00:04:03 INFO    START resolve_teravideo
+00:04:03 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+00:04:05 INFO    HTTP 200 in 1.1s [application/json]
+00:04:05 INFO    OK resolve_teravideo in 1.1s -> 1 file(s)
+00:04:05 INFO    [job 6] TeraVideo: downloading 1/1...
+00:04:05 INFO    START download
+00:04:06 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 206 Partial Content
+Date: Fri, 25 Dec 2026 18:34:05 GMT
+Content-Type: video/mp4
+Content-Length: 1
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes 0-0/2859856
+content-disposition: attachment; filename="2026-04-13-18-34-22.mp4"; filename*=UTF-8''2026-04-13-18-34-22.mp4
+Accept-Ranges: bytes
+Cache-Control: private, no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: 0
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443
+00:04:06 INFO    Server supports ranges, 2.7 MB, 16 connections
+00:04:07 INFO    Downloading: 0.2 MB / 2.7 MB (9%)
+00:04:08 INFO    Downloading: 2.7 MB / 2.7 MB (100%)
+00:04:08 INFO    Parallel download finished in 3s (0.98 MB/s)
+00:04:08 INFO    OK download in 3.7s -> downloads/6/2026-04-13-18-34-22.mp4
+00:04:08 INFO    [job 6] Uploading 1/1...
+00:04:09 INFO    Remuxed with faststart
+00:04:09 INFO    Could not inspect file: NameError("name 'mp4_layout' is not defined")
+00:04:09 INFO    Video info: 480x854, 66s
+00:04:09 INFO    Upload started: 2026-04-13-18-34-22.mp4
+00:04:11 INFO    [job 6] Uploading: 0.4 MB / 2.3 MB (16%)
+00:04:11 INFO    Uploading: 0.5 MB / 2.3 MB (21%)
+00:15:29 INFO    [job 6] Uploading: 1.1 MB / 2.3 MB (49%)
+00:15:29 WARNING Server closed the connection: [Errno 32] Broken pipe
+00:15:30 INFO    Uploading: 1.2 MB / 2.3 MB (54%)
+00:15:57 INFO    [job 6] Uploading: 1.4 MB / 2.3 MB (60%)
+00:15:57 WARNING Server closed the connection: [Errno 57] Socket is not connected
+00:15:58 INFO    Uploading: 1.5 MB / 2.3 MB (65%)
+00:18:12 INFO    [job 6] Uploading: 1.9 MB / 2.3 MB (81%)
+00:18:12 WARNING Server closed the connection: [Errno 32] Broken pipe
+00:18:14 INFO    Uploading: 2.0 MB / 2.3 MB (87%)
+00:18:15 INFO    Uploading: 2.3 MB / 2.3 MB (100%)
+00:18:16 INFO    Upload finished
+00:18:16 INFO    [job 6] Done.
+00:18:29 INFO    Bot is running. Keep this app open.
+00:18:44 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig']
+00:18:44 INFO    [job 1] Processing https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig
+00:18:44 INFO    [job 1] Started
+00:18:44 INFO    [job 1] TeraVideo: getting the link...
+00:18:45 INFO    START resolve_teravideo
+00:18:45 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+00:18:46 INFO    HTTP 200 in 1.0s [application/json]
+00:18:46 INFO    OK resolve_teravideo in 1.0s -> 1 file(s)
+00:18:46 INFO    [job 1] TeraVideo: downloading 1/1...
+00:18:46 INFO    START download
+00:18:48 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 206 Partial Content
+Date: Fri, 25 Dec 2026 18:48:47 GMT
+Content-Type: video/mp4
+Content-Length: 1
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes 0-0/2859856
+content-disposition: attachment; filename="2026-04-13-18-34-22.mp4"; filename*=UTF-8''2026-04-13-18-34-22.mp4
+Accept-Ranges: bytes
+Cache-Control: private, no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: 0
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443
+00:18:48 INFO    Server supports ranges, 2.7 MB, 16 connections
+00:18:50 INFO    Downloading: 0.2 MB / 2.7 MB (9%)
+00:18:51 INFO    Downloading: 2.7 MB / 2.7 MB (100%)
+00:18:51 INFO    Parallel download finished in 3s (0.89 MB/s)
+00:18:51 INFO    OK download in 5.4s -> downloads/1/2026-04-13-18-34-22.mp4
+00:18:51 INFO    [job 1] Uploading 1/1...
+00:18:52 INFO    Remuxed with faststart
+00:18:52 INFO    Could not inspect file: NameError("name 'mp4_layout' is not defined")
+00:18:52 INFO    Video info: 480x854, 66s
+00:18:52 INFO    Upload started: 2026-04-13-18-34-22.mp4
+00:18:52 INFO    [job 1] Still working (8s)
+00:18:55 INFO    Uploading: 0.5 MB / 2.3 MB (21%)
+00:18:58 INFO    Uploading: 1.1 MB / 2.3 MB (49%)
+00:19:01 INFO    [job 1] Uploading: 1.6 MB / 2.3 MB (71%)
+00:19:01 INFO    Uploading: 1.8 MB / 2.3 MB (76%)
+00:19:04 INFO    Uploading: 2.3 MB / 2.3 MB (100%)
+00:19:05 INFO    Upload finished
+00:19:05 INFO    [job 1] Done.
+00:31:49 WARNING Server closed the connection: [Errno 57] Socket is not connected
+00:32:00 INFO    Bot is running. Keep this app open.
+00:32:25 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig']
+00:32:25 INFO    [job 1] Processing https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig
+00:32:25 INFO    [job 1] Started
+00:32:26 INFO    [job 1] TeraVideo: getting the link...
+00:32:26 INFO    START resolve_teravideo
+00:32:26 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+00:32:27 INFO    HTTP 200 in 1.4s [application/json]
+00:32:27 INFO    OK resolve_teravideo in 1.4s -> 1 file(s)
+00:32:27 INFO    [job 1] TeraVideo: downloading 1/1...
+00:32:27 INFO    START download
+00:32:28 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 206 Partial Content
+Date: Fri, 25 Dec 2026 19:02:28 GMT
+Content-Type: video/mp4
+Content-Length: 1
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes 0-0/2859856
+content-disposition: attachment; filename="2026-04-13-18-34-22.mp4"; filename*=UTF-8''2026-04-13-18-34-22.mp4
+Accept-Ranges: bytes
+Cache-Control: private, no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: 0
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443
+00:32:28 INFO    Server supports ranges, 2.7 MB, 16 connections
+00:32:31 INFO    Downloading: 0.2 MB / 2.7 MB (9%)
+00:32:32 INFO    Downloading: 2.7 MB / 2.7 MB (100%)
+00:32:32 INFO    Parallel download finished in 4s (0.68 MB/s)
+00:32:32 INFO    OK download in 4.8s -> downloads/1/2026-04-13-18-34-22.mp4
+00:32:32 INFO    [job 1] Uploading 1/1...
+00:32:32 INFO    Remuxed with faststart
+00:32:33 INFO    Could not inspect file: NameError("name 'mp4_layout' is not defined")
+00:32:33 INFO    Video info: 480x854, 66s
+00:32:33 INFO    Upload started: 2026-04-13-18-34-22.mp4
+00:32:34 INFO    [job 1] Uploading: 0.1 MB / 2.3 MB (5%)
+00:32:36 INFO    Uploading: 0.5 MB / 2.3 MB (21%)
+00:32:39 INFO    Uploading: 1.1 MB / 2.3 MB (49%)
+00:32:43 INFO    Uploading: 1.8 MB / 2.3 MB (76%)
+00:32:43 INFO    [job 1] Uploading: 1.8 MB / 2.3 MB (76%)
+00:32:46 INFO    Uploading: 2.3 MB / 2.3 MB (100%)
+00:32:46 INFO    Upload finished
+00:32:46 INFO    [job 1] Done.
+00:35:50 INFO    Bot is running. Keep this app open.
+00:35:58 INFO    Message received, 1 link(s): ['https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig']
+00:35:58 INFO    [job 1] Processing https://terasharefile.com/s/1nBFeBMi8C5TsXUsTQLAYig
+00:35:58 INFO    [job 1] Started
+00:35:58 INFO    [job 1] TeraVideo: getting the link...
+00:35:58 INFO    START resolve_teravideo
+00:35:58 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+00:35:59 INFO    HTTP 200 in 0.8s [application/json]
+00:35:59 INFO    OK resolve_teravideo in 0.8s -> 1 file(s)
+00:35:59 INFO    [job 1] TeraVideo: downloading 1/1...
+00:35:59 INFO    START download
+00:36:00 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 206 Partial Content
+Date: Fri, 25 Dec 2026 19:06:00 GMT
+Content-Type: video/mp4
+Content-Length: 1
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes 0-0/2859856
+content-disposition: attachment; filename="2026-04-13-18-34-22.mp4"; filename*=UTF-8''2026-04-13-18-34-22.mp4
+Accept-Ranges: bytes
+Cache-Control: private, no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: 0
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+x-turbo-charged-b
+00:36:00 INFO    Server supports ranges, 2.7 MB, 16 connections
+00:36:01 INFO    Downloading: 0.2 MB / 2.7 MB (9%)
+00:36:02 INFO    Downloading: 2.7 MB / 2.7 MB (100%)
+00:36:02 INFO    Parallel download finished in 2s (1.13 MB/s)
+00:36:02 INFO    OK download in 3.0s -> downloads/1/2026-04-13-18-34-22.mp4
+00:36:02 INFO    [job 1] Uploading 1/1...
+00:36:02 INFO    Remuxed with faststart
+00:36:03 INFO    Could not inspect file: NameError("name 'mp4_layout' is not defined")
+00:36:03 INFO    Video info: 480x854, 66s
+00:36:03 INFO    Upload started: 2026-04-13-18-34-22.mp4
+00:36:05 INFO    Uploading: 0.5 MB / 2.3 MB (21%)
+00:36:06 INFO    [job 1] Uploading: 0.5 MB / 2.3 MB (21%)
+00:36:09 INFO    Uploading: 1.1 MB / 2.3 MB (49%)
+00:36:12 INFO    Uploading: 1.6 MB / 2.3 MB (71%)
+00:36:15 INFO    [job 1] Uploading: 2.0 MB / 2.3 MB (87%)
+00:36:15 INFO    Uploading: 2.2 MB / 2.3 MB (98%)
+00:36:16 INFO    Uploading: 2.3 MB / 2.3 MB (100%)
+00:36:17 INFO    Upload finished
+00:36:17 INFO    [job 1] Done.
