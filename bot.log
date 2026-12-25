@@ -964,3 +964,4 @@ alt-svc: h3=":443
 00:45:13 INFO    Uploading: 2.3 MB / 2.3 MB (100%)
 00:45:14 INFO    Upload finished
 00:45:14 INFO    [job 1] Done.
+00:52:36 WARNING Server closed the connection: [Errno 57] Socket is not connected
