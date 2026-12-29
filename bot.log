@@ -1356,3 +1356,23 @@ TeraVideo: teravideo: HTTP 403: {"success": false, "error": "This share requires
 
 Do you want me to try other resolvers? Yes or no
 22:09:57 INFO    [job 2] OK, skipped.
+22:11:01 INFO    Message received, 1 link(s): ['https://1024terabox.com/s/1QssU0UF-69K9npDICy5kxQ']
+22:11:01 INFO    [job 3] Processing https://1024terabox.com/s/1QssU0UF-69K9npDICy5kxQ
+22:11:01 INFO    [job 3] Started
+22:11:02 INFO    [job 3] TeraVideo: getting the link...
+22:11:02 INFO    START resolve_teravideo
+22:11:02 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+22:11:10 INFO    [job 3] Still working (8s)
+22:11:11 INFO    HTTP 410 in 8.9s [application/json]
+22:11:11 ERROR   FAILED resolve_teravideo after 8.9s
+Traceback (most recent call last):
+  File "bot.py", line 692, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 118, in resolve_teravideo
+    raise RuntimeError(f"teravideo: HTTP {r.status_code}: {json.dumps(answer)[:200]}")
+RuntimeError: teravideo: HTTP 410: {"success": false, "error": "This share link has expired or was removed by the owner.", "category": "expired", "upstream_code": 105, "diagnostics": {"input_url": "https://1024terabox.com/s/1QssU0UF-69
+22:11:11 INFO    TeraVideo failed: RuntimeError('teravideo: HTTP 410: {"success": false, "error": "This share link has expired or was removed by the owner.", "category": "expired", "upstream_code": 105, "diagnostics": {"input_url": "https://1024terabox.com/s/1QssU0UF-69')
+22:11:11 INFO    [job 3] Failed.
+TeraVideo: teravideo: HTTP 410: {"success": false, "error": "This share link has expired or was removed by the owner.", "category": "expired", "upstream_code": 105, "diagnostics": {"input_url": "https://1024tera
+
+Do you want me to try other resolvers? Yes or no
