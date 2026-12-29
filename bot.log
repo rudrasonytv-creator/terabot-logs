@@ -1355,3 +1355,4 @@ RuntimeError: teravideo: HTTP 403: {"success": false, "error": "This share requi
 TeraVideo: teravideo: HTTP 403: {"success": false, "error": "This share requires a password or verification code to access. Please append ?pwd=CODE to your link or enter the extraction password.", "category": "p
 
 Do you want me to try other resolvers? Yes or no
+22:09:57 INFO    [job 2] OK, skipped.
