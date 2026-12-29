@@ -1241,3 +1241,117 @@ RuntimeError: teravideo: HTTP 410: {"success": false, "error": "This share link 
 TeraVideo: teravideo: HTTP 410: {"success": false, "error": "This share link has expired or was removed by the owner.", "category": "expired", "upstream_code": 105, "diagnostics": {"input_url": "https://1024tera
 
 Do you want me to try other resolvers? Yes or no
+22:08:47 INFO    [job 1] Processing https://1024terabox.com/s/15YvKocMDma_0Fpb81QRMiQ
+22:08:47 INFO    [job 1] Started
+22:08:47 INFO    Message received, 1 link(s): ['https://1024terabox.com/s/1xp4rHQHH9aATd0Pfu9whvg']
+22:08:47 ERROR   Unhandled exception on button
+Traceback (most recent call last):
+  File "/var/mobile/Containers/Data/Application/401BE1A2-0A23-45AE-B91B-572A1B4CE173/Library/lib/python3.13/site-packages/telethon/client/updates.py", line 605, in _dispatch_update
+    await callback(event)
+  File "bot.py", line 591, in button
+    await event.answer()
+  File "/var/mobile/Containers/Data/Application/401BE1A2-0A23-45AE-B91B-572A1B4CE173/Library/lib/python3.13/site-packages/telethon/events/callbackquery.py", line 245, in answer
+    return await self._client(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/var/mobile/Containers/Data/Application/401BE1A2-0A23-45AE-B91B-572A1B4CE173/Library/lib/python3.13/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/mobile/Containers/Data/Application/401BE1A2-0A23-45AE-B91B-572A1B4CE173/Library/lib/python3.13/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.QueryIdInvalidError: The query ID is invalid (caused by SetBotCallbackAnswerRequest)
+22:08:47 INFO    [job 1] TeraWala: getting the link...
+22:08:48 INFO    START resolve_terawala
+22:08:48 INFO    HTTP POST https://terawala.in/api/resolve
+22:08:50 INFO    HTTP 502 in 2.8s [application/json]
+22:08:52 INFO    HTTP POST https://terawala.in/api/resolve
+22:08:55 INFO    HTTP 502 in 2.3s [application/json]
+22:08:55 INFO    [job 1] Still working (8s)
+22:08:59 INFO    HTTP POST https://terawala.in/api/resolve
+22:09:06 INFO    [job 1] Still working (18s)
+22:09:06 INFO    HTTP 502 in 7.0s [application/json]
+22:09:12 ERROR   FAILED resolve_terawala after 24.1s
+Traceback (most recent call last):
+  File "bot.py", line 692, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 170, in resolve_terawala
+    raise RuntimeError(f"terawala: {error}")
+RuntimeError: terawala: HTTP 502
+22:09:12 INFO    TeraWala failed: RuntimeError('terawala: HTTP 502')
+22:09:12 INFO    [job 1] TeraBoxDownloaders: getting the link...
+22:09:12 INFO    START resolve_teraboxdownloaders
+22:09:12 INFO    HTTP GET https://teraboxdownloaders.com/
+22:09:14 INFO    [job 1] Still working (26s)
+22:09:14 INFO    HTTP 200 in 2.2s [text/html; charset=UTF-8]
+22:09:14 INFO    HTTP POST https://teraboxdownloaders.com/wp-admin/admin-ajax.php
+22:09:15 INFO    HTTP 403 in 0.7s [application/json; charset=UTF-8]
+22:09:15 INFO    HTTP POST https://labthrust.com/terabox/api/fetch
+22:09:16 INFO    HTTP 401 in 1.1s [application/json]
+22:09:16 INFO    HTTP POST https://labthrust.com/terabox/api/fetch
+22:09:17 INFO    HTTP 401 in 1.4s [application/json]
+22:09:17 INFO    HTTP POST https://labthrust.com/terabox/api/fetch
+22:09:18 INFO    HTTP 401 in 0.4s [application/json]
+22:09:18 INFO    HTTP POST https://labthrust.com/terabox/api/fetch
+22:09:18 INFO    HTTP 401 in 0.3s [application/json]
+22:09:18 INFO    HTTP POST https://labthrust.com/terabox/api/fetch
+22:09:19 INFO    HTTP 401 in 1.2s [application/json]
+22:09:19 ERROR   FAILED resolve_teraboxdownloaders after 7.5s
+Traceback (most recent call last):
+  File "bot.py", line 692, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 257, in resolve_teraboxdownloaders
+    raise RuntimeError(f"teraboxdownloaders: {error}")
+RuntimeError: teraboxdownloaders: HTTP 401: {"ok": false, "error": "unauthorized"}
+22:09:19 INFO    TeraBoxDownloaders failed: RuntimeError('teraboxdownloaders: HTTP 401: {"ok": false, "error": "unauthorized"}')
+22:09:19 INFO    [job 1] getindevicetera: getting the link...
+22:09:20 INFO    START resolve_getindevicetera
+22:09:20 INFO    HTTP GET https://getindevice.com/terabox-downloader/
+22:09:21 INFO    HTTP 200 in 1.5s [text/html; charset=utf-8]
+22:09:21 INFO    HTTP GET https://getindevice.com/api/token/?_t=1798562361587
+22:09:22 INFO    HTTP 200 in 0.6s [application/json]
+22:09:22 INFO    getindevicetera token: HTTP 200, fields ['token']
+22:09:22 INFO    HTTP POST https://getindevice.com/api/download/
+22:09:22 INFO    HTTP 401 in 0.5s [application/json]
+22:09:22 INFO    HTTP POST https://getindevice.com/api/download/
+22:09:22 INFO    [job 1] Still working (35s)
+22:09:23 INFO    HTTP 401 in 0.5s [application/json]
+22:09:23 INFO    HTTP POST https://getindevice.com/api/download/
+22:09:23 INFO    HTTP 401 in 0.5s [application/json]
+22:09:23 INFO    HTTP POST https://getindevice.com/api/download/
+22:09:24 INFO    HTTP 401 in 0.5s [application/json]
+22:09:24 INFO    HTTP POST https://getindevice.com/api/download/
+22:09:24 INFO    HTTP 401 in 0.5s [application/json]
+22:09:24 ERROR   FAILED resolve_getindevicetera after 4.6s
+Traceback (most recent call last):
+  File "bot.py", line 692, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 312, in resolve_getindevicetera
+    raise RuntimeError(f"getindevicetera: {error}")
+RuntimeError: getindevicetera: HTTP 401: {"error":"Missing request token"}
+22:09:24 INFO    getindevicetera failed: RuntimeError('getindevicetera: HTTP 401: {"error":"Missing request token"}')
+22:09:24 INFO    [job 1] Failed.
+TeraWala: terawala: HTTP 502
+TeraBoxDownloaders: teraboxdownloaders: HTTP 401: {"ok": false, "error": "unauthorized"}
+getindevicetera: getindevicetera: HTTP 401: {"error":"Missing request token"}
+22:09:24 INFO    [job 2] Processing https://1024terabox.com/s/1xp4rHQHH9aATd0Pfu9whvg
+22:09:24 INFO    [job 2] Started
+22:09:25 INFO    [job 2] TeraVideo: getting the link...
+22:09:25 INFO    START resolve_teravideo
+22:09:25 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+22:09:33 INFO    [job 2] Still working (8s)
+22:09:33 INFO    HTTP 403 in 8.5s [application/json]
+22:09:33 ERROR   FAILED resolve_teravideo after 8.5s
+Traceback (most recent call last):
+  File "bot.py", line 692, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 118, in resolve_teravideo
+    raise RuntimeError(f"teravideo: HTTP {r.status_code}: {json.dumps(answer)[:200]}")
+RuntimeError: teravideo: HTTP 403: {"success": false, "error": "This share requires a password or verification code to access. Please append ?pwd=CODE to your link or enter the extraction password.", "category": "password_required", "r
+22:09:33 INFO    TeraVideo failed: RuntimeError('teravideo: HTTP 403: {"success": false, "error": "This share requires a password or verification code to access. Please append ?pwd=CODE to your link or enter the extraction password.", "category": "password_required", "r')
+22:09:33 INFO    [job 2] Failed.
+TeraVideo: teravideo: HTTP 403: {"success": false, "error": "This share requires a password or verification code to access. Please append ?pwd=CODE to your link or enter the extraction password.", "category": "p
+
+Do you want me to try other resolvers? Yes or no
