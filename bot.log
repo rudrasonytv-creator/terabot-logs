@@ -1130,3 +1130,114 @@ RuntimeError: curl failed with exit code 18
 TeraVideo: curl failed with exit code 18
 
 Do you want me to try other resolvers? Yes or no
+01:20:41 INFO    [job 2] OK, skipped.
+01:20:48 INFO    Message received, 1 link(s): ['https://www.terabox.com/sharing/link?surl=yTrNGRYTyg5FyiQkLE28nQ']
+01:20:48 INFO    [job 3] Processing https://www.terabox.com/sharing/link?surl=yTrNGRYTyg5FyiQkLE28nQ
+01:20:48 INFO    [job 3] Started
+01:20:48 INFO    [job 3] TeraVideo: getting the link...
+01:20:48 INFO    START resolve_teravideo
+01:20:48 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+01:20:49 INFO    HTTP 200 in 0.8s [application/json]
+01:20:49 INFO    teravideo response:
+{
+ "success": true,
+ "data": {
+  "title": "Superman.and.Lois.S04E04.@RuffgSeriesss.mp4",
+  "extension": "mp4",
+  "category": "video",
+  "category_label": "Video (MP4)",
+  "is_video": true,
+  "size": 216972578,
+  "size_formatted": "206.9 MB",
+  "duration": 2484,
+  "duration_formatted": "41m 24s",
+  "thumbnail": "https://teravideo.in/terabox-api/api.php?action=thumb&url=https%3A%2F%2Fdata.1024tera.com%2Fthumbnail%2F6eb7aa49bfd6f127c3f516ec6deb8437%3Ffid%3D4398780460940-250528-618589196381242%26time%3D1798214400%26rt%3Dsh%26sign%3DFDTAER-DCb740ccc5511e5e8fedcff06b081203-%252Bn9pstvPJcpaLx%252BTNbevvSqMhtE%253D%26expires%3D8h%26chkv%3D0%26chkbd%3D0%26chkpc%3D%26dp-logid%3D255917991647397839%26dp-callid%3D0%26size%3Dc850_u580%26quality%3D100%26vuk%3D-%26ft%3Dvideo&share=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DyTrNGRYTyg5FyiQkLE28nQ&fid=618589196381242",
+  "fs_id": "618589196381242",
+  "download_url": "https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***",
+  "stream_url": "https://teravideo.in/terabox-player-online/?url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DyTrNGRYTyg5FyiQkLE28nQ",
+  "share_url": "https://www.terabox.com/sharing/link?surl=yTrNGRYTyg5FyiQkLE28nQ",
+  "files": []
+ }
+}
+01:20:49 INFO    teravideo: 4 URL field(s) in the response
+01:20:49 INFO        thumbnail: https://teravideo.in/terabox-api/api.php?action=thumb&url=https%3A%2F%2Fdata.1024tera.com%2Fthumbnail%2F6eb7aa49bfd6f127c3f516ec6deb8437%3Ffid%3D4398780460940-250528-618589196381242%26time%3D1798214400%26rt%3Dsh%26sign%3DFDTAER-DCb740ccc5511e5e8fedcf
+01:20:49 INFO        download_url: https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+01:20:49 INFO        stream_url: https://teravideo.in/terabox-player-online/?url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DyTrNGRYTyg5FyiQkLE28nQ
+01:20:49 INFO        share_url: https://www.terabox.com/sharing/link?surl=yTrNGRYTyg5FyiQkLE28nQ
+01:20:49 INFO    teravideo: 1 'download_url' link(s) will be downloaded
+01:20:49 INFO    OK resolve_teravideo in 0.8s -> 1 file(s)
+01:20:49 INFO    TeraVideo: 1 direct link(s) received
+01:20:49 INFO        link 1: Superman.and.Lois.S04E04.@RuffgSeriesss.mp4 -> https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+01:20:49 INFO    TeraVideo: taking link 1/1: https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+01:20:49 INFO    [job 3] TeraVideo: downloading 1/1...
+01:20:49 INFO    START download
+01:20:49 INFO    Downloading 'Superman.and.Lois.S04E04.@RuffgSeriesss.mp4' with curl: https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+01:20:51 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Fri, 25 Dec 2026 19:50:51 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */65357260
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Fri, 25 Dec 2026 19:50:51 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Report-To: {
+01:20:51 INFO    Range probe: server did not answer 206 Partial Content
+01:20:51 INFO    Range requests not supported, using single-connection curl
+01:20:56 INFO    [job 3] Still working (8s)
+01:21:04 INFO    [job 3] Still working (16s)
+01:21:11 INFO    curl finished: 62.3 MB
+01:21:11 INFO    OK download in 21.7s -> downloads/3/Superman.and.Lois.S04E04.@RuffgSeriesss.mp4
+01:21:11 INFO    [job 3] Uploading 1/1...
+01:21:12 INFO    Remuxed with faststart
+01:21:12 INFO    Remux size: 65357260 -> 50621820 bytes
+01:21:12 INFO    File: Superman.and.Lois.S04E04.@RuffgSeriesss.mp4, 48.3 MB
+01:21:12 INFO    Video info: 720x328, 2294s
+01:21:12 INFO    Upload started: Superman.and.Lois.S04E04.@RuffgSeriesss.mp4
+01:21:12 INFO    Uploading: 0.1 MB / 48.3 MB (0%)
+01:21:13 INFO    [job 3] Uploading: 0.1 MB / 48.3 MB (0%)
+01:21:16 INFO    Uploading: 1.0 MB / 48.3 MB (2%)
+01:21:19 INFO    Uploading: 1.8 MB / 48.3 MB (3%)
+01:21:21 INFO    [job 3] Uploading: 2.0 MB / 48.3 MB (4%)
+01:21:22 INFO    Uploading: 2.4 MB / 48.3 MB (4%)
+01:21:26 INFO    Uploading: 3.0 MB / 48.3 MB (6%)
+01:21:29 INFO    [job 3] Uploading: 3.4 MB / 48.3 MB (6%)
+01:21:29 INFO    Uploading: 3.5 MB / 48.3 MB (7%)
+01:21:33 INFO    Uploading: 4.1 MB / 48.3 MB (8%)
+22:06:41 INFO    Bot is running. Keep this app open.
+22:06:41 INFO    Log upload enabled, repo rudrasonytv-creator/terabot-logs
+22:07:09 INFO    Message received, 1 link(s): ['https://1024terabox.com/s/15YvKocMDma_0Fpb81QRMiQ']
+22:07:09 INFO    [job 1] Processing https://1024terabox.com/s/15YvKocMDma_0Fpb81QRMiQ
+22:07:09 INFO    [job 1] Started
+22:07:09 INFO    [job 1] TeraVideo: getting the link...
+22:07:09 INFO    START resolve_teravideo
+22:07:09 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+22:07:34 INFO    [job 1] Still working (24s)
+22:07:34 INFO    HTTP 410 in 24.2s [application/json]
+22:07:34 ERROR   FAILED resolve_teravideo after 24.2s
+Traceback (most recent call last):
+  File "bot.py", line 692, in wrapper
+    result = func(*args, **kwargs)
+  File "bot.py", line 118, in resolve_teravideo
+    raise RuntimeError(f"teravideo: HTTP {r.status_code}: {json.dumps(answer)[:200]}")
+RuntimeError: teravideo: HTTP 410: {"success": false, "error": "This share link has expired or was removed by the owner.", "category": "expired", "upstream_code": 105, "diagnostics": {"input_url": "https://1024terabox.com/s/15YvKocMDma
+22:07:34 INFO    TeraVideo failed: RuntimeError('teravideo: HTTP 410: {"success": false, "error": "This share link has expired or was removed by the owner.", "category": "expired", "upstream_code": 105, "diagnostics": {"input_url": "https://1024terabox.com/s/15YvKocMDma')
+22:07:34 INFO    [job 1] Failed.
+TeraVideo: teravideo: HTTP 410: {"success": false, "error": "This share link has expired or was removed by the owner.", "category": "expired", "upstream_code": 105, "diagnostics": {"input_url": "https://1024tera
+
+Do you want me to try other resolvers? Yes or no
