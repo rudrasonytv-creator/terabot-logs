@@ -1376,3 +1376,5 @@ RuntimeError: teravideo: HTTP 410: {"success": false, "error": "This share link 
 TeraVideo: teravideo: HTTP 410: {"success": false, "error": "This share link has expired or was removed by the owner.", "category": "expired", "upstream_code": 105, "diagnostics": {"input_url": "https://1024tera
 
 Do you want me to try other resolvers? Yes or no
+01:44:03 INFO    Bot is running. Keep this app open.
+01:44:03 INFO    Log upload enabled, repo rudrasonytv-creator/terabot-logs
