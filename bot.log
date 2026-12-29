@@ -1378,3 +1378,148 @@ TeraVideo: teravideo: HTTP 410: {"success": false, "error": "This share link has
 Do you want me to try other resolvers? Yes or no
 01:44:03 INFO    Bot is running. Keep this app open.
 01:44:03 INFO    Log upload enabled, repo rudrasonytv-creator/terabot-logs
+01:59:50 WARNING Server closed the connection: [Errno 54] Connection reset by peer
+01:59:50 WARNING Security error while unpacking a received message: Server replied with a wrong session ID (see FAQ for details)
+01:59:50 INFO    Message received, 1 link(s): ['https://teraboxapp.com/s/1Vz3aKP1HEXyeuUR2gkrGdA']
+01:59:50 INFO    [job 1] Processing https://teraboxapp.com/s/1Vz3aKP1HEXyeuUR2gkrGdA
+01:59:50 INFO    [job 1] Started
+01:59:50 INFO    [job 1] TeraVideo: getting the link...
+01:59:50 INFO    START resolve_teravideo
+01:59:50 INFO    HTTP GET https://teravideo.in/terabox-api/downloader-api.php
+01:59:55 INFO    HTTP 200 in 4.7s [application/json]
+01:59:55 INFO    teravideo response:
+{
+ "success": true,
+ "data": {
+  "title": "tg@availableallbachup07042410.mp4",
+  "extension": "mp4",
+  "category": "video",
+  "category_label": "Video (MP4)",
+  "is_video": true,
+  "size": 11029688,
+  "size_formatted": "10.5 MB",
+  "duration": 0,
+  "duration_formatted": "Duration unavailable",
+  "thumbnail": "https://teravideo.in/terabox-api/api.php?action=thumb&url=https%3A%2F%2Fdata.1024tera.com%2Fthumbnail%2Fe199393287ed9595d433533920bb5401%3Ffid%3D4399064213123-250528-1008321091522526%26time%3D1798574400%26rt%3Dsh%26sign%3DFDTAER-DCb740ccc5511e5e8fedcff06b081203-nzX%252BFRXsVVd0txSLOZjY7TwK2Uw%253D%26expires%3D8h%26chkv%3D0%26chkbd%3D0%26chkpc%3D%26dp-logid%3D352891567197706963%26dp-callid%3D0%26size%3Dc850_u580%26quality%3D100%26vuk%3D-%26ft%3Dvideo&share=https%3A%2F%2Fteraboxapp.com%2Fs%2F1Vz3aKP1HEXyeuUR2gkrGdA&fid=1008321091522526",
+  "fs_id": "1008321091522526",
+  "download_url": "https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***",
+  "stream_url": "https://teravideo.in/terabox-player-online/?url=https%3A%2F%2Fteraboxapp.com%2Fs%2F1Vz3aKP1HEXyeuUR2gkrGdA",
+  "share_url": "https://teraboxapp.com/s/1Vz3aKP1HEXyeuUR2gkrGdA",
+  "files": [
+   {
+    "fs_id": "1008321091522526",
+    "name": "tg@availableallbachup07042410.mp4",
+    "size_formatted": "10.5 MB",
+    "is_video": true
+   },
+   {
+    "fs_id": "287055921590214",
+    "name": "tg@availableallbachup07042409.mp4",
+    "size_formatted": "7.7 MB",
+    "is_video": true
+   },
+   {
+    "fs_id": "591703862526497",
+    "name": "tg@availableallbachup07042408.mp4",
+    "size_formatted": "4.5 MB",
+    "is_video": true
+   },
+   {
+    "fs_id": "691848657686018",
+    "name": "tg@availableallbachup07042407.mp4",
+    "size_formatted": "14.6 MB",
+    "is_video": true
+   },
+   {
+    "fs_id": "344272969858509",
+    "name": "tg@availableallbachup07042406.mp4",
+    "size_formatted": "10.7 MB",
+    "is_video": true
+   },
+   {
+    "fs_id": "1005043568172005",
+    "name": "tg@availableallbachup07042405.mp4",
+    "size_formatted": "5.1 MB",
+    "is_video": true
+   },
+   {
+    "fs_id": "111210982197362",
+    "name": "tg@availableallbachup07042404.mp4",
+    "size_formatted": "1.7 MB",
+    "is_video": true
+   },
+   {
+    "fs_id": "257141037153323",
+    "name": "tg@availableallbachup07042403.mp4",
+    "size_formatted": "4.1 MB",
+    "is_video": true
+   },
+   {
+    "fs_id": "451833104674700",
+    "name": "tg@availableallbachup07042402.mp4",
+    "size_formatted": "21.8 MB",
+    "is_video": true
+   },
+   {
+    "fs_id": "8968749161691",
+    "name": "tg@availableallbachup07042401.mp4",
+    "size_formatted": "4.6 MB",
+    "is_video": true
+   }
+  ]
+ }
+}
+01:59:55 INFO    teravideo: 4 URL field(s) in the response
+01:59:55 INFO        thumbnail: https://teravideo.in/terabox-api/api.php?action=thumb&url=https%3A%2F%2Fdata.1024tera.com%2Fthumbnail%2Fe199393287ed9595d433533920bb5401%3Ffid%3D4399064213123-250528-1008321091522526%26time%3D1798574400%26rt%3Dsh%26sign%3DFDTAER-DCb740ccc5511e5e8fedc
+01:59:55 INFO        download_url: https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+01:59:55 INFO        stream_url: https://teravideo.in/terabox-player-online/?url=https%3A%2F%2Fteraboxapp.com%2Fs%2F1Vz3aKP1HEXyeuUR2gkrGdA
+01:59:55 INFO        share_url: https://teraboxapp.com/s/1Vz3aKP1HEXyeuUR2gkrGdA
+01:59:55 INFO    teravideo: 1 'download_url' link(s) will be downloaded
+01:59:55 INFO    OK resolve_teravideo in 4.7s -> 1 file(s)
+01:59:55 INFO    TeraVideo: 1 direct link(s) received
+01:59:55 INFO        link 1: tg@availableallbachup07042410.mp4 -> https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+01:59:55 INFO    TeraVideo: taking link 1/1: https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+01:59:55 INFO    [job 1] TeraVideo: downloading 1/1...
+01:59:55 INFO    START download
+01:59:55 INFO    Downloading 'tg@availableallbachup07042410.mp4' with curl: https://teravideo.in/terabox-api/downloader-api.php?action=download&token=***
+01:59:58 INFO    [job 1] Still working (8s)
+02:00:04 INFO    Range probe: curl exit 0, headers:
+HTTP/1.1 416 Range Not Satisfiable
+Date: Tue, 29 Dec 2026 20:30:04 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.3.38
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+access-control-allow-origin: https://teravideo.in
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type, Range, Authorization, X-Requested-With
+access-control-max-age: 86400
+content-range: bytes */6871964
+Accept-Ranges: none
+Cache-Control: no-cache, must-revalidate, max-age=0
+expires: Tue, 29 Dec 2026 20:30:03 GMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Nel: {"report
+02:00:04 INFO    Range probe: server did not answer 206 Partial Content
+02:00:04 INFO    Range requests not supported, using single-connection curl
+02:00:06 INFO    [job 1] Still working (16s)
+02:00:14 INFO    curl finished: 6.6 MB
+02:00:14 INFO    OK download in 18.8s -> downloads/1/tg@availableallbachup07042410.mp4
+02:00:14 INFO    [job 1] Uploading 1/1...
+02:00:14 INFO    Remuxed with faststart
+02:00:14 INFO    Remux size: 6871964 -> 6051834 bytes
+02:00:14 INFO    File: tg@availableallbachup07042410.mp4, 5.8 MB
+02:00:14 INFO    Video info: 360x640, 136s
+02:00:14 INFO    Upload started: tg@availableallbachup07042410.mp4
+02:00:15 INFO    [job 1] Still working (24s)
+02:00:15 INFO    Uploading: 0.1 MB / 5.8 MB (2%)
+02:01:00 INFO    [job 1] Uploading: 0.5 MB / 5.8 MB (8%)
+02:01:00 INFO    Uploading: 0.6 MB / 5.8 MB (10%)
